@@ -237,8 +237,7 @@ def get_response(
         start_time = time.time()
         st.session_state.llm_call_count += 1
         resp = client.messages.create(
-            # use whichever Claude model you want to lock in
-            model="claude-sonnet-4-5-20250929",   # example, stable snapshot ID :contentReference[oaicite:1]{index=1}
+            model="claude-sonnet-5-5",
             max_tokens=4096,
             system=system_text,
             messages=[
